@@ -1,4 +1,5 @@
 sqlite> SELECT * FROM teams;
+
 id         | name                          | sport
 ---------- | ----------------------------- | ----------
 1          | United States National Soccer | Soccer
